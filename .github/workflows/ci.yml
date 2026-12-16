@@ -37,3 +37,10 @@ jobs:
 
       - name: Run checks
         run: pnpm check
+
+  build:
+    name: build
+    needs: [check]
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "All checks passed"
