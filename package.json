@@ -11,23 +11,57 @@
     "url": "git+https://github.com/mancuoj/vitepress-theme-flexoki.git"
   },
   "bugs": "https://github.com/mancuoj/vitepress-theme-flexoki/issues",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "engines": {
+    "node": ">=22.18.0"
+  },
   "keywords": [
     "vitepress",
     "vitepress-theme",
     "flexoki",
-    "theme"
+    "theme",
+    "css"
   ],
+  "style": "./index.css",
+  "exports": {
+    ".": "./index.css",
+    "./index.css": "./index.css",
+    "./accents/*.css": "./accents/*.css",
+    "./package.json": "./package.json"
+  },
   "files": [
+    "accents",
     "index.css"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
+    "dev": "pnpm -C site dev",
+    "build": "pnpm -C site build",
+    "preview": "pnpm -C site preview",
     "format": "prettier -w .",
+    "format:check": "prettier --check .",
+    "test": "node --test",
+    "check:pkg": "publint",
+    "check": "pnpm format:check && pnpm test && pnpm build && pnpm check:pkg",
     "release": "bumpp"
   },
+  "peerDependencies": {
+    "vitepress": "^1.0.0 || ^2.0.0-alpha.0"
+  },
+  "peerDependenciesMeta": {
+    "vitepress": {
+      "optional": true
+    }
+  },
   "devDependencies": {
-    "@mancuoj/prettier-config": "^0.6.0",
+    "@mancuoj/prettier-config": "^0.7.0",
     "bumpp": "^12.3.0",
-    "prettier": "^3.9.9"
+    "prettier": "^3.10.3",
+    "publint": "^0.3.25"
   },
   "prettier": "@mancuoj/prettier-config"
 }

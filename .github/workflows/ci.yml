@@ -10,29 +10,30 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build:
-    name: build
+  check:
+    name: check (Node ${{ matrix.node }})
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [22, 24]
     steps:
       - name: Checkout
         uses: actions/checkout@v7
 
       - name: Install pnpm
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
         with:
           version: 12
 
-      - name: Set node LTS
+      - name: Setup Node ${{ matrix.node }}
         uses: actions/setup-node@v7
         with:
-          node-version: lts/*
+          node-version: ${{ matrix.node }}
           cache: pnpm
 
       - name: Install
         run: pnpm install --frozen-lockfile
 
-      - name: Build site
-        run: pnpm -C site run build
-
-      - name: publint
-        run: pnpm dlx publint
+      - name: Run checks
+        run: pnpm check

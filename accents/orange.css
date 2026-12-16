@@ -1,0 +1,13 @@
+:root {
+  --vp-c-brand-1: var(--flexoki-orange-600);
+  --vp-c-brand-2: var(--flexoki-orange-500);
+  --vp-c-brand-3: var(--flexoki-orange-400);
+  --vp-c-brand-soft: var(--flexoki-orange-soft);
+}
+
+.dark {
+  --vp-c-brand-1: var(--flexoki-orange-200);
+  --vp-c-brand-2: var(--flexoki-orange-300);
+  --vp-c-brand-3: var(--flexoki-orange-400);
+  --vp-c-brand-soft: var(--flexoki-orange-dark-soft);
+}

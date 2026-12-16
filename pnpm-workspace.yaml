@@ -2,3 +2,5 @@ packages:
   - site
 allowBuilds:
   esbuild: true
+minimumReleaseAgeExclude:
+  - '@mancuoj/prettier-config@0.7.0'
