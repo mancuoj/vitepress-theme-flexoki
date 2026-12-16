@@ -1,0 +1,103 @@
+:root[data-flexoki-accent='red'] {
+  --vp-c-brand-1: var(--flexoki-red-600);
+  --vp-c-brand-2: var(--flexoki-red-500);
+  --vp-c-brand-3: var(--flexoki-red-400);
+  --vp-c-brand-soft: var(--flexoki-red-soft);
+}
+:root.dark[data-flexoki-accent='red'] {
+  --vp-c-brand-1: var(--flexoki-red-200);
+  --vp-c-brand-2: var(--flexoki-red-300);
+  --vp-c-brand-3: var(--flexoki-red-400);
+  --vp-c-brand-soft: var(--flexoki-red-dark-soft);
+}
+
+:root[data-flexoki-accent='orange'] {
+  --vp-c-brand-1: var(--flexoki-orange-600);
+  --vp-c-brand-2: var(--flexoki-orange-500);
+  --vp-c-brand-3: var(--flexoki-orange-400);
+  --vp-c-brand-soft: var(--flexoki-orange-soft);
+}
+:root.dark[data-flexoki-accent='orange'] {
+  --vp-c-brand-1: var(--flexoki-orange-200);
+  --vp-c-brand-2: var(--flexoki-orange-300);
+  --vp-c-brand-3: var(--flexoki-orange-400);
+  --vp-c-brand-soft: var(--flexoki-orange-dark-soft);
+}
+
+:root[data-flexoki-accent='yellow'] {
+  --vp-c-brand-1: var(--flexoki-yellow-600);
+  --vp-c-brand-2: var(--flexoki-yellow-500);
+  --vp-c-brand-3: var(--flexoki-yellow-400);
+  --vp-c-brand-soft: var(--flexoki-yellow-soft);
+}
+:root.dark[data-flexoki-accent='yellow'] {
+  --vp-c-brand-1: var(--flexoki-yellow-200);
+  --vp-c-brand-2: var(--flexoki-yellow-300);
+  --vp-c-brand-3: var(--flexoki-yellow-400);
+  --vp-c-brand-soft: var(--flexoki-yellow-dark-soft);
+}
+
+:root[data-flexoki-accent='green'] {
+  --vp-c-brand-1: var(--flexoki-green-600);
+  --vp-c-brand-2: var(--flexoki-green-500);
+  --vp-c-brand-3: var(--flexoki-green-400);
+  --vp-c-brand-soft: var(--flexoki-green-soft);
+}
+:root.dark[data-flexoki-accent='green'] {
+  --vp-c-brand-1: var(--flexoki-green-200);
+  --vp-c-brand-2: var(--flexoki-green-300);
+  --vp-c-brand-3: var(--flexoki-green-400);
+  --vp-c-brand-soft: var(--flexoki-green-dark-soft);
+}
+
+:root[data-flexoki-accent='cyan'] {
+  --vp-c-brand-1: var(--flexoki-cyan-600);
+  --vp-c-brand-2: var(--flexoki-cyan-500);
+  --vp-c-brand-3: var(--flexoki-cyan-400);
+  --vp-c-brand-soft: var(--flexoki-cyan-soft);
+}
+:root.dark[data-flexoki-accent='cyan'] {
+  --vp-c-brand-1: var(--flexoki-cyan-200);
+  --vp-c-brand-2: var(--flexoki-cyan-300);
+  --vp-c-brand-3: var(--flexoki-cyan-400);
+  --vp-c-brand-soft: var(--flexoki-cyan-dark-soft);
+}
+
+:root[data-flexoki-accent='blue'] {
+  --vp-c-brand-1: var(--flexoki-blue-600);
+  --vp-c-brand-2: var(--flexoki-blue-500);
+  --vp-c-brand-3: var(--flexoki-blue-400);
+  --vp-c-brand-soft: var(--flexoki-blue-soft);
+}
+:root.dark[data-flexoki-accent='blue'] {
+  --vp-c-brand-1: var(--flexoki-blue-200);
+  --vp-c-brand-2: var(--flexoki-blue-300);
+  --vp-c-brand-3: var(--flexoki-blue-400);
+  --vp-c-brand-soft: var(--flexoki-blue-dark-soft);
+}
+
+:root[data-flexoki-accent='purple'] {
+  --vp-c-brand-1: var(--flexoki-purple-600);
+  --vp-c-brand-2: var(--flexoki-purple-500);
+  --vp-c-brand-3: var(--flexoki-purple-400);
+  --vp-c-brand-soft: var(--flexoki-purple-soft);
+}
+:root.dark[data-flexoki-accent='purple'] {
+  --vp-c-brand-1: var(--flexoki-purple-200);
+  --vp-c-brand-2: var(--flexoki-purple-300);
+  --vp-c-brand-3: var(--flexoki-purple-400);
+  --vp-c-brand-soft: var(--flexoki-purple-dark-soft);
+}
+
+:root[data-flexoki-accent='magenta'] {
+  --vp-c-brand-1: var(--flexoki-magenta-600);
+  --vp-c-brand-2: var(--flexoki-magenta-500);
+  --vp-c-brand-3: var(--flexoki-magenta-400);
+  --vp-c-brand-soft: var(--flexoki-magenta-soft);
+}
+:root.dark[data-flexoki-accent='magenta'] {
+  --vp-c-brand-1: var(--flexoki-magenta-200);
+  --vp-c-brand-2: var(--flexoki-magenta-300);
+  --vp-c-brand-3: var(--flexoki-magenta-400);
+  --vp-c-brand-soft: var(--flexoki-magenta-dark-soft);
+}
