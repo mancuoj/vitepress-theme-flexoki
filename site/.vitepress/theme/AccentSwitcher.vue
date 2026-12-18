@@ -71,7 +71,7 @@ onBeforeUnmount(() => {
       aria-label="Switch Flexoki accent color"
       @click="open = !open"
     >
-      <span class="flexoki-dot" :style="{ backgroundColor: `var(--flexoki-${current}-400)` }" />
+      <span class="flexoki-dot flexoki-trigger-dot" />
       <span class="flexoki-label">{{ ACCENTS.find((a) => a.id === current)?.label }}</span>
       <svg
         class="flexoki-chevron"
@@ -152,6 +152,10 @@ onBeforeUnmount(() => {
   height: 10px;
   border-radius: 9999px;
   flex-shrink: 0;
+}
+
+.flexoki-trigger-dot {
+  background-color: var(--vp-c-brand-3);
 }
 
 .flexoki-chevron {
