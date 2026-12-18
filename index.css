@@ -254,3 +254,44 @@
   --vp-c-brand-3: var(--flexoki-cyan-400);
   --vp-c-brand-soft: var(--flexoki-cyan-dark-soft);
 }
+
+:root {
+  --flexoki-scrollbar-thumb: var(--flexoki-base-200);
+  --flexoki-scrollbar-thumb-hover: var(--flexoki-base-300);
+  --flexoki-scrollbar-track: transparent;
+}
+
+.dark {
+  --flexoki-scrollbar-thumb: var(--flexoki-base-800);
+  --flexoki-scrollbar-thumb-hover: var(--flexoki-base-700);
+  --flexoki-scrollbar-track: transparent;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--flexoki-scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--flexoki-scrollbar-thumb);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--flexoki-scrollbar-thumb-hover);
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--flexoki-scrollbar-thumb) var(--flexoki-scrollbar-track);
+  }
+}
